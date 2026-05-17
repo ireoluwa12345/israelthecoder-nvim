@@ -7,3 +7,8 @@ vim.diagnostic.config({
   update_in_insert = false, -- Errors usually only update when you exit Insert mode
   underline = true,
 })
+
+vim.opt.tabstop = 2      -- Number of spaces a tab character represents
+vim.opt.softtabstop = 2  -- Number of spaces a tab counts for while editing
+vim.opt.shiftwidth = 2   -- Number of spaces for auto-indentation (<<, >>)
+vim.opt.expandtab = true -- Convert tabs to spaces

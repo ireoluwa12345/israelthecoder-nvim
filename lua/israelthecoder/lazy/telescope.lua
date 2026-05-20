@@ -21,5 +21,6 @@ return {
 		vim.keymap.set('n', '<leader>ps', function()
 			builtin.grep_string({ search = vim.fn.input("Grep > ") })
 		end)
+    vim.keymap.set('n', '<leader>pc', require('telescope.builtin').current_buffer_fuzzy_find, { desc = 'Fuzzy search current file' })
 	end
 }
